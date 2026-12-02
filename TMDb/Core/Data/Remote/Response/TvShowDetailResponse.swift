@@ -29,6 +29,7 @@ struct TvShowDetailResponse: Decodable {
     let externalMedia: ExternalMediaResponse?
     let seasons: [TvShowSeasonResponseModel]
     let creators: [TvShowCreatorResponseModel]?
+    let watchProviders: WatchProvidersResponse?
     
     private enum CodingKeys: String, CodingKey {
         case id
@@ -52,6 +53,7 @@ struct TvShowDetailResponse: Decodable {
         case externalMedia = "external_ids"
         case seasons
         case creators = "created_by"
+        case watchProviders = "watch/providers"
     }
 }
 

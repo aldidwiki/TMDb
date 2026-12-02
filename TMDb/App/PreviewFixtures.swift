@@ -15,19 +15,27 @@ enum PreviewFixtures {
     static let genre = GenreModel(id: 878, name: "Science Fiction")
     static let genreTile = DashboardPresenter.GenreTile(id: 878, name: "Science Fiction", monogram: "SF",
                                                         background: 0xEEF0FF, accent: 0x3B4CCA)
+    static let watchProviders = [
+        WatchProvider(id: 1, name: "HBO Max", logoPath: nil),
+        WatchProvider(id: 2, name: "Apple TV", logoPath: nil),
+        WatchProvider(id: 3, name: "Prime Video", logoPath: nil),
+        WatchProvider(id: 4, name: "Netflix", logoPath: nil),
+        WatchProvider(id: 5, name: "Vidio", logoPath: nil)
+    ]
     static let movieDetail = MovieDetailModel(
         id: 1, title: "The Last Horizon", rating: 8.4, posterPath: "", overview: movie.overview,
         tagline: "Beyond the signal", releaseDate: movie.releaseDate, backdropPath: "", runtime: 118,
         certification: "PG-13", genre: genre.name, cast: [], budget: 0, revenue: 0, status: "Released",
         spokenLanguage: "English", instagramId: "", facebookId: "", twitterId: "", imdbId: "",
-        videos: [], voteCount: 120, director: "Alex Morgan", usReleaseDate: movie.releaseDate, composer: nil
+        videos: [], voteCount: 120, director: "Alex Morgan", usReleaseDate: movie.releaseDate, composer: nil,
+        watchProviders: Array(watchProviders.prefix(2))
     )
     static let show = TvShowDetailModel(
         id: 2, backdropPath: "", releaseDate: "2024-09-21", title: "After the Rain", overview: "Two friends return to their hometown.",
         posterPath: "", tagline: "", status: "Returning Series", type: "Scripted", genre: "Drama", rating: 7.8,
         runtime: 42, spokenLanguage: "English", contentRating: "TV-14", instagramId: "", facebookId: "",
         twitterId: "", imdbId: "", videos: [video], credits: [credit], networks: [], seasons: [season], voteCount: 42,
-        creators: "Sam Lee", executiveProducers: nil
+        creators: "Sam Lee", executiveProducers: nil, watchProviders: Array(watchProviders.suffix(1))
     )
     static let person = PersonModel(id: 3, name: "Alex Morgan", profilePath: "", birthday: "1986-05-14",
                                     deathday: "", gender: "", biography: "Alex Morgan is a filmmaker and actor.",

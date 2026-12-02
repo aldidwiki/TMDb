@@ -61,7 +61,9 @@ extension MovieDataSource: MovieDataSourceProtocol {
     }
 
     func getMovie(movieId: Int) -> AnyPublisher<MovieDetailResponse, Error> {
-        TMDbRequest.value("movie/\(movieId)", parameters: ["append_to_response": "release_dates,credits,external_ids,videos"])
+        TMDbRequest.value("movie/\(movieId)", parameters: [
+            "append_to_response": "release_dates,credits,external_ids,videos,watch/providers"
+        ])
     }
 
     func getSimilarMovies(movieId: Int, page: Int) -> AnyPublisher<MovieResponse, Error> {

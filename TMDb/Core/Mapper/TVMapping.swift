@@ -52,7 +52,8 @@ extension Mapper {
             creators: joinedCreditNames(tvShowDetailResponse.creators?.map(\.name) ?? []),
             executiveProducers: joinedCreditNames(tvShowDetailResponse.credits.crew?
                 .filter { $0.jobs?.contains { $0.job == "Executive Producer" } == true }
-                .map(\.name) ?? [])
+                .map(\.name) ?? []),
+            watchProviders: mapWatchProviders(tvShowDetailResponse.watchProviders)
         )
     }
 

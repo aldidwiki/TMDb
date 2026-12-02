@@ -27,6 +27,7 @@ struct MovieDetailResponse: Decodable {
     let spokenLanguages: [SpokenLanguageResponse]
     let externalMedia: ExternalMediaResponse?
     let videos: VideoResponse
+    let watchProviders: WatchProvidersResponse?
     
     private enum CodingKeys: String, CodingKey {
         case id
@@ -48,6 +49,7 @@ struct MovieDetailResponse: Decodable {
         case spokenLanguages = "spoken_languages"
         case externalMedia = "external_ids"
         case videos
+        case watchProviders = "watch/providers"
     }
 }
 

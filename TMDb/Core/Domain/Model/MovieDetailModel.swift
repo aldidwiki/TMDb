@@ -33,4 +33,5 @@ struct MovieDetailModel: Identifiable {
     let director: String?
     let usReleaseDate: String?
     let composer: String?
+    let watchProviders: [WatchProvider]
 }

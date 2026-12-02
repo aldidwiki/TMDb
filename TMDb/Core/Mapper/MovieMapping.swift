@@ -75,7 +75,8 @@ extension Mapper {
             voteCount: movieDetailResponse.voteCount,
             director: crewNames(for: "Director", in: movieDetailResponse.credits.crew ?? []),
             usReleaseDate: usTheatricalReleaseDate(in: movieDetailResponse.releaseDates.results),
-            composer: crewNames(for: "Original Music Composer", in: movieDetailResponse.credits.crew ?? [])
+            composer: crewNames(for: "Original Music Composer", in: movieDetailResponse.credits.crew ?? []),
+            watchProviders: mapWatchProviders(movieDetailResponse.watchProviders)
         )
     }
 

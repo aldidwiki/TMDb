@@ -33,4 +33,5 @@ struct TvShowDetailModel: Identifiable {
     let voteCount: Int?
     let creators: String?
     let executiveProducers: String?
+    let watchProviders: [WatchProvider]
 }

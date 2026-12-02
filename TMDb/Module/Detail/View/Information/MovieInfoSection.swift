@@ -15,23 +15,28 @@ struct MovieInfoSection: View {
             return (field.label, value)
         }
 
-        if !values.isEmpty {
+        if !values.isEmpty || !movie.watchProviders.isEmpty {
             VStack(alignment: .leading, spacing: 12) {
                 DetailSectionHeading("Movie info")
 
-                LazyVGrid(columns: Array(repeating: GridItem(.flexible(), alignment: .topLeading), count: 2),
-                          alignment: .leading, spacing: 12) {
-                    ForEach(values, id: \.label) { field in
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(field.label)
-                                .font(.caption)
-                                .foregroundStyle(DashboardDesign.secondaryText)
-                            Text(field.value)
-                                .font(.subheadline.weight(.medium))
-                                .foregroundStyle(DashboardDesign.text)
+                VStack(alignment: .leading, spacing: 12) {
+                    if !values.isEmpty {
+                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), alignment: .topLeading), count: 2),
+                                  alignment: .leading, spacing: 12) {
+                            ForEach(values, id: \.label) { field in
+                                VStack(alignment: .leading, spacing: 4) {
+                                    Text(field.label)
+                                        .font(.caption)
+                                        .foregroundStyle(DashboardDesign.secondaryText)
+                                    Text(field.value)
+                                        .font(.subheadline.weight(.medium))
+                                        .foregroundStyle(DashboardDesign.text)
+                                }
+                                .accessibilityElement(children: .combine)
+                            }
                         }
-                        .accessibilityElement(children: .combine)
                     }
+                    WatchProvidersSection(providers: movie.watchProviders)
                 }
                 .padding(13)
                 .background(DashboardDesign.surface, in: RoundedRectangle(cornerRadius: DashboardDesign.controlRadius))

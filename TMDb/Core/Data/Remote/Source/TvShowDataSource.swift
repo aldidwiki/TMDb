@@ -23,7 +23,9 @@ final class TvShowDataSource: NSObject {
 
 extension TvShowDataSource: TvShowDataSourceProtocol {
     func getTvShow(tvShowId: Int) -> AnyPublisher<TvShowDetailResponse, Error> {
-        TMDbRequest.value("tv/\(tvShowId)", parameters: ["append_to_response": "content_ratings,videos,aggregate_credits,external_ids"])
+        TMDbRequest.value("tv/\(tvShowId)", parameters: [
+            "append_to_response": "content_ratings,videos,aggregate_credits,external_ids,watch/providers"
+        ])
     }
 
     func getSimilarTvShows(tvShowId: Int, page: Int) -> AnyPublisher<TvResponse, Error> {
