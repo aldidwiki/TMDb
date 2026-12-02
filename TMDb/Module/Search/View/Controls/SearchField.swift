@@ -3,13 +3,17 @@ import SwiftUI
 struct SearchField: View {
     @Binding var query: String
     @FocusState private var isSearchFocused: Bool
+    var placeholder: LocalizedStringKey = "Search movies, shows, people"
+    var cornerRadius: CGFloat = DashboardDesign.controlRadius
 
     var body: some View {
+        let shape = RoundedRectangle(cornerRadius: cornerRadius)
+
         HStack(spacing: 12) {
             Image(systemName: "magnifyingglass")
                 .accessibilityHidden(true)
 
-            TextField("Search movies, shows, people", text: $query)
+            TextField(placeholder, text: $query)
                 .foregroundStyle(DashboardDesign.text)
                 .submitLabel(.search)
                 .focused($isSearchFocused)
@@ -33,10 +37,9 @@ struct SearchField: View {
         .padding(.leading, 14)
         .padding(.trailing, query.isEmpty ? 14 : 0)
         .frame(minHeight: 48)
-        .background(DashboardDesign.surface, in: RoundedRectangle(cornerRadius: DashboardDesign.controlRadius))
+        .background(DashboardDesign.surface, in: shape)
         .overlay {
-            RoundedRectangle(cornerRadius: DashboardDesign.controlRadius)
-                .strokeBorder(isSearchFocused ? DashboardDesign.accent : DashboardDesign.border)
+            shape.strokeBorder(isSearchFocused ? DashboardDesign.accent : DashboardDesign.border)
                 .allowsHitTesting(false)
         }
     }
