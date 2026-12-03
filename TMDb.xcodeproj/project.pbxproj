@@ -64,6 +64,7 @@
 		A9F9DEF19B7037D653D00327 /* PersonPhotoTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A70AF7DDB6ACAE839BD6D6C /* PersonPhotoTile.swift */; };
 		ADB43103420BD88FEFDEEA29 /* GenreFilterDrawer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36A3E1361C23639340E1EED4 /* GenreFilterDrawer.swift */; };
 		AE13F07C2F40111300755120 /* PersonCreditsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE13F07B2F40111300755120 /* PersonCreditsView.swift */; };
+		A61202000000000000000111 /* PersonCreditsFilterDrawer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A61202000000000000000101 /* PersonCreditsFilterDrawer.swift */; };
 		AE13F0802F40111300755120 /* AnimatedFavoriteButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE13F07F2F40111300755120 /* AnimatedFavoriteButton.swift */; };
 		AE13F0822F40111300755120 /* BackdropGalleryPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE13F0812F40111300755120 /* BackdropGalleryPresenter.swift */; };
 		AE13F0862F40111300755120 /* ZoomablePhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE13F0852F40111300755120 /* ZoomablePhoto.swift */; };
@@ -284,6 +285,7 @@
 		A8CDC23DA0C324102126CC86 /* DashboardTrailerButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardTrailerButton.swift; sourceTree = "<group>"; };
 		AD315D662DF464555F9893EC /* FavoritesList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesList.swift; sourceTree = "<group>"; };
 		AE13F07B2F40111300755120 /* PersonCreditsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonCreditsView.swift; sourceTree = "<group>"; };
+		A61202000000000000000101 /* PersonCreditsFilterDrawer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonCreditsFilterDrawer.swift; sourceTree = "<group>"; };
 		AE13F07F2F40111300755120 /* AnimatedFavoriteButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedFavoriteButton.swift; sourceTree = "<group>"; };
 		AE13F0812F40111300755120 /* BackdropGalleryPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackdropGalleryPresenter.swift; sourceTree = "<group>"; };
 		AE13F0852F40111300755120 /* ZoomablePhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoomablePhoto.swift; sourceTree = "<group>"; };
@@ -1255,6 +1257,7 @@
 			isa = PBXGroup;
 			children = (
 				AE13F07B2F40111300755120 /* PersonCreditsView.swift */,
+				A61202000000000000000101 /* PersonCreditsFilterDrawer.swift */,
 				75E196EF948206DEE0777B6B /* PersonCreditRow.swift */,
 				E3A6DABB964787458E5993AB /* PersonKnownForCard.swift */,
 			);
@@ -1625,6 +1628,7 @@
 				AE13F0862F40111300755120 /* ZoomablePhoto.swift in Sources */,
 				CEBD44602A08E98F00BBD9B6 /* PersonDetailView.swift in Sources */,
 				AE13F07C2F40111300755120 /* PersonCreditsView.swift in Sources */,
+				A61202000000000000000111 /* PersonCreditsFilterDrawer.swift in Sources */,
 				CE7BB4DA2BAA981C0080FA7F /* BackdropGalleryView.swift in Sources */,
 				CEFAA5FB2AB2A61000B3FD37 /* TvShowEpisodeItemView.swift in Sources */,
 				CE1F2C712A53ED5E00478B2A /* TvShowDetailResponse.swift in Sources */,

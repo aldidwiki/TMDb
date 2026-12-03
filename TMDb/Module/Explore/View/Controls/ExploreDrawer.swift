@@ -208,7 +208,7 @@ struct ExploreDrawer: View {
                 .font(.subheadline.weight(.medium))
                 .foregroundStyle(DashboardDesign.text)
                 .accessibilityAddTraits(.isHeader)
-            ExploreChipLayout { content() }
+            FilterChipLayout { content() }
         }
     }
 
@@ -239,7 +239,7 @@ struct ExploreDrawer: View {
     }
 }
 
-private struct ExploreChipLayout: Layout {
+struct FilterChipLayout: Layout {
     private let spacing: CGFloat = 8
 
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {

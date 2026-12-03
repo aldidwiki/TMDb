@@ -25,6 +25,7 @@ struct PersonCreditResponseModel: Decodable {
     let popularity: Double?
     let mediaType: String
     let tvTitle: String?
+    let genreIDs: [Int]?
     
     private enum CodingKeys: String, CodingKey {
         case id
@@ -39,5 +40,6 @@ struct PersonCreditResponseModel: Decodable {
         case popularity
         case mediaType = "media_type"
         case tvTitle = "name"
+        case genreIDs = "genre_ids"
     }
 }

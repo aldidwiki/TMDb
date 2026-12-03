@@ -26,6 +26,7 @@ class PersonPresenter {
         var posterPath: String
         var roles: [String]
         var episodeCount: Int
+        var genreIDs: Set<Int> = []
     }
 
     struct ProfileLink: Identifiable {
@@ -122,6 +123,7 @@ class PersonPresenter {
                 }
                 // Different roles may cover the same episodes.
                 items[index].episodeCount = max(items[index].episodeCount, credit.episodeCount)
+                items[index].genreIDs.formUnion(credit.genreIDs)
             } else {
                 let year = String(credit.releaseDate.prefix(4))
                 indexByRoute[route] = items.count
@@ -131,7 +133,8 @@ class PersonPresenter {
                     releaseYear: year.count == 4 && (Int(year) ?? 0) > 0 ? year : nil,
                     posterPath: posterPath,
                     roles: hasRole ? [roleLabel] : [],
-                    episodeCount: credit.episodeCount
+                    episodeCount: credit.episodeCount,
+                    genreIDs: Set(credit.genreIDs)
                 ))
             }
         }

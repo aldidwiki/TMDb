@@ -63,7 +63,8 @@ extension Mapper {
                     ? (credit.episodeCount ?? 0)
                     : 0,
                 mediaType: credit.mediaType,
-                isCrewCredit: isCrewCredit
+                isCrewCredit: isCrewCredit,
+                genreIDs: credit.genreIDs ?? []
             )
         }.sorted {
             $0.releaseDate > $1.releaseDate

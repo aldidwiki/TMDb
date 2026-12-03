@@ -18,6 +18,7 @@ struct CreditModel: Identifiable, Equatable {
     let episodeCount: Int
     let mediaType: String
     var isCrewCredit = false
+    var genreIDs: [Int] = []
 
     static func castInBillingOrder(_ credits: [Self]) -> [Self] {
         var seen: Set<Int> = []

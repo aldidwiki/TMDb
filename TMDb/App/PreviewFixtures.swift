@@ -60,7 +60,8 @@ enum PreviewFixtures {
     static let credit = CreditModel(id: person.id, name: person.name, profilePath: "", characterName: "Captain Vega",
                                      order: 0, popularity: 12, releaseDate: "", episodeCount: 4, mediaType: "movie")
     static let creditItem = PersonPresenter.CreditListItem(id: .movie(movie.id), title: movie.title, releaseYear: "2025",
-                                                           posterPath: "", roles: [credit.characterName], episodeCount: 0)
+                                                           posterPath: "", roles: [credit.characterName], episodeCount: 0,
+                                                           genreIDs: [genre.id])
     static let similarTitle = SimilarTitle(id: 2, title: "After the Rain", posterPath: "", releaseDate: "2024-09-21", rating: 7.8)
     static let season = TvShowSeasonModel(id: 10, posterPath: "", seasonName: "Season 1", seasonAirDate: "2024-09-21",
                                           episodeCount: 4, seasonNumber: 1, seasonOverview: "Two friends return to their hometown.", seasonVoteAverage: 7.8)

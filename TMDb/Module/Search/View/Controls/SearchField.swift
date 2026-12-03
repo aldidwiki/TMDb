@@ -5,9 +5,11 @@ struct SearchField: View {
     @FocusState private var isSearchFocused: Bool
     var placeholder: LocalizedStringKey = "Search movies, shows, people"
     var cornerRadius: CGFloat = DashboardDesign.controlRadius
+    var focus: FocusState<Bool>.Binding? = nil
 
     var body: some View {
         let shape = RoundedRectangle(cornerRadius: cornerRadius)
+        let searchFocus = focus ?? $isSearchFocused
 
         HStack(spacing: 12) {
             Image(systemName: "magnifyingglass")
@@ -16,8 +18,8 @@ struct SearchField: View {
             TextField(placeholder, text: $query)
                 .foregroundStyle(DashboardDesign.text)
                 .submitLabel(.search)
-                .focused($isSearchFocused)
-                .onSubmit { isSearchFocused = false }
+                .focused(searchFocus)
+                .onSubmit { searchFocus.wrappedValue = false }
 
             if !query.isEmpty {
                 Button {
@@ -39,7 +41,7 @@ struct SearchField: View {
         .frame(minHeight: 48)
         .background(DashboardDesign.surface, in: shape)
         .overlay {
-            shape.strokeBorder(isSearchFocused ? DashboardDesign.accent : DashboardDesign.border)
+            shape.strokeBorder(searchFocus.wrappedValue ? DashboardDesign.accent : DashboardDesign.border)
                 .allowsHitTesting(false)
         }
     }
