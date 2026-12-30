@@ -13,7 +13,12 @@ struct TMDbApp: App {
     
     var body: some Scene {
         WindowGroup {
+            #if DEBUG
             SplashView()
+                .modifier(NetworkLogPresentation())
+            #else
+            SplashView()
+            #endif
         }
         .modelContainer(SwiftDataContextManager.shared.container)
     }
