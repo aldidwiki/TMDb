@@ -1,9 +1,12 @@
 import Alamofire
 import Combine
+#if DEBUG
+import NetworkLogKit
+#endif
 
 enum TMDbRequest {
     #if DEBUG
-    private static let session = Session(eventMonitors: [NetworkLogger()])
+    private static let session = Session(eventMonitors: [NetworkLogger.shared])
     #else
     private static let session = Session.default
     #endif

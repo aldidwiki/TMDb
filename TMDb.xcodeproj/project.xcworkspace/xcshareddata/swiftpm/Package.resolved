@@ -1,5 +1,5 @@
 {
-  "originHash" : "32b69e2bcc03c08fc17a45b1f6550f9eee9429fa4eda38bb99aff0e195b653ed",
+  "originHash" : "64bfdcb9cb4153483a5d7b9679015429b82da3549feeb0fac9a13d01128945ab",
   "pins" : [
     {
       "identity" : "alamofire",
@@ -8,6 +8,15 @@
       "state" : {
         "revision" : "78424be314842833c04bc3bef5b72e85fff99204",
         "version" : "5.6.4"
+      }
+    },
+    {
+      "identity" : "network-log-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/aldidwiki/network-log-kit.git",
+      "state" : {
+        "revision" : "d73776c3a9a8054b85dc8f4292cd94201e07490f",
+        "version" : "1.0.0"
       }
     },
     {

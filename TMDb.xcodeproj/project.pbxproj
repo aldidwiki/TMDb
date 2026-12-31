@@ -25,13 +25,7 @@
 		1E662DF0DB59FBF99344E1D9 /* PreviewFixtures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F9C5A6E35AE681BFCB7D218 /* PreviewFixtures.swift */; };
 		20471B582FC80ACFB5C4E866 /* YearPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2520E50DDB2B957DB38BE9F4 /* YearPicker.swift */; };
 		21325F40A435EF10E32197F9 /* TMDbRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCEBF8230B37E84A72C84FBB /* TMDbRequest.swift */; };
-		217E510ACC27414E9F35CF18 /* NetworkLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217E510ACC27414E9F35CF19 /* NetworkLogger.swift */; };
-		217E510ACC27414E9F35CF20 /* NetworkLogPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217E510ACC27414E9F35CF30 /* NetworkLogPayload.swift */; };
-		217E510ACC27414E9F35CF21 /* NetworkLogStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217E510ACC27414E9F35CF31 /* NetworkLogStyle.swift */; };
 		217E510ACC27414E9F35CF22 /* NetworkLogPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217E510ACC27414E9F35CF32 /* NetworkLogPresentation.swift */; };
-		217E510ACC27414E9F35CF23 /* NetworkLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217E510ACC27414E9F35CF33 /* NetworkLogView.swift */; };
-		217E510ACC27414E9F35CF24 /* NetworkLogDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217E510ACC27414E9F35CF34 /* NetworkLogDetailView.swift */; };
-		217E510ACC27414E9F35CF25 /* NetworkPayloadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217E510ACC27414E9F35CF35 /* NetworkPayloadView.swift */; };
 		2305CF14BBF18D82BD92C8EE /* SearchField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C8470DE3B842AE0BBE6A49D /* SearchField.swift */; };
 		27AD845ACDE7C762EF64CE55 /* DrawerActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDD2C8929A93567681388876 /* DrawerActionButton.swift */; };
 		2CF387DCCD70B9CB4FE4499C /* SplashArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40137D90DC525016A44EDE72 /* SplashArtwork.swift */; };
@@ -160,6 +154,7 @@
 		CEC654F6292F544B007B393A /* CustomError.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEC654F5292F544B007B393A /* CustomError.swift */; };
 		CEC654F9292F54C8007B393A /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = CEC654F8292F54C8007B393A /* SDWebImage */; };
 		CEC654FC292F54DA007B393A /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = CEC654FB292F54DA007B393A /* SDWebImageSwiftUI */; };
+		217E510ACC27414E9F35CF41 /* NetworkLogKit in Frameworks */ = {isa = PBXBuildFile; productRef = 217E510ACC27414E9F35CF43 /* NetworkLogKit */; };
 		CEC654FF292F54EA007B393A /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = CEC654FE292F54EA007B393A /* Alamofire */; };
 		CEC65504292F5537007B393A /* MovieResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEC65503292F5537007B393A /* MovieResponse.swift */; };
 		CEC65506292F561E007B393A /* MovieDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEC65505292F561E007B393A /* MovieDataSource.swift */; };
@@ -327,13 +322,7 @@
 		BC10198C74DDBDF006D2B621 /* PersonBiography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonBiography.swift; sourceTree = "<group>"; };
 		BC7D6775E5C05BAF4AAAA2ED /* FavoriteMediaCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoriteMediaCard.swift; sourceTree = "<group>"; };
 		BCEBF8230B37E84A72C84FBB /* TMDbRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TMDbRequest.swift; sourceTree = "<group>"; };
-		217E510ACC27414E9F35CF19 /* NetworkLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkLogger.swift; sourceTree = "<group>"; };
-		217E510ACC27414E9F35CF30 /* NetworkLogPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkLogPayload.swift; sourceTree = "<group>"; };
-		217E510ACC27414E9F35CF31 /* NetworkLogStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkLogStyle.swift; sourceTree = "<group>"; };
 		217E510ACC27414E9F35CF32 /* NetworkLogPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkLogPresentation.swift; sourceTree = "<group>"; };
-		217E510ACC27414E9F35CF33 /* NetworkLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkLogView.swift; sourceTree = "<group>"; };
-		217E510ACC27414E9F35CF34 /* NetworkLogDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkLogDetailView.swift; sourceTree = "<group>"; };
-		217E510ACC27414E9F35CF35 /* NetworkPayloadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkPayloadView.swift; sourceTree = "<group>"; };
 		BD27A47BEA8CA8D1F9A0C432 /* DetailArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailArtwork.swift; sourceTree = "<group>"; };
 		BEC66846A64812E36DFA6E93 /* DetailBackdrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailBackdrop.swift; sourceTree = "<group>"; };
 		BF2BD52A6CA09BDDFB703347 /* SearchPersonCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchPersonCard.swift; sourceTree = "<group>"; };
@@ -442,6 +431,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				CEC654FF292F54EA007B393A /* Alamofire in Frameworks */,
+				217E510ACC27414E9F35CF41 /* NetworkLogKit in Frameworks */,
 				CEC654FC292F54DA007B393A /* SDWebImageSwiftUI in Frameworks */,
 				CEC654F9292F54C8007B393A /* SDWebImage in Frameworks */,
 			);
@@ -857,8 +847,6 @@
 			isa = PBXGroup;
 			children = (
 				BCEBF8230B37E84A72C84FBB /* TMDbRequest.swift */,
-				217E510ACC27414E9F35CF19 /* NetworkLogger.swift */,
-				217E510ACC27414E9F35CF30 /* NetworkLogPayload.swift */,
 				CEC65505292F561E007B393A /* MovieDataSource.swift */,
 				CE1F2C682A53B3D900478B2A /* PersonDataSource.swift */,
 				CE1F2C6C2A53B7AC00478B2A /* TvShowDataSource.swift */,
@@ -1073,10 +1061,6 @@
 			isa = PBXGroup;
 			children = (
 				217E510ACC27414E9F35CF32 /* NetworkLogPresentation.swift */,
-				217E510ACC27414E9F35CF33 /* NetworkLogView.swift */,
-				217E510ACC27414E9F35CF34 /* NetworkLogDetailView.swift */,
-				217E510ACC27414E9F35CF35 /* NetworkPayloadView.swift */,
-				217E510ACC27414E9F35CF31 /* NetworkLogStyle.swift */,
 			);
 			path = NetworkLog;
 			sourceTree = "<group>";
@@ -1387,6 +1371,7 @@
 				CEC654F8292F54C8007B393A /* SDWebImage */,
 				CEC654FB292F54DA007B393A /* SDWebImageSwiftUI */,
 				CEC654FE292F54EA007B393A /* Alamofire */,
+				217E510ACC27414E9F35CF43 /* NetworkLogKit */,
 			);
 			productName = TMDb;
 			productReference = CEC654E1292F5381007B393A /* TMDb.app */;
@@ -1420,6 +1405,7 @@
 				CEC654F7292F54C8007B393A /* XCRemoteSwiftPackageReference "SDWebImage" */,
 				CEC654FA292F54DA007B393A /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
 				CEC654FD292F54EA007B393A /* XCRemoteSwiftPackageReference "Alamofire" */,
+				217E510ACC27414E9F35CF42 /* XCRemoteSwiftPackageReference "network-log-kit" */,
 			);
 			productRefGroup = CEC654E2292F5381007B393A /* Products */;
 			projectDirPath = "";
@@ -1475,13 +1461,7 @@
 				A61202000000000000000012 /* WatchProvider.swift in Sources */,
 				A61202000000000000000013 /* WatchProviderMapping.swift in Sources */,
 				21325F40A435EF10E32197F9 /* TMDbRequest.swift in Sources */,
-				217E510ACC27414E9F35CF18 /* NetworkLogger.swift in Sources */,
-				217E510ACC27414E9F35CF20 /* NetworkLogPayload.swift in Sources */,
-				217E510ACC27414E9F35CF21 /* NetworkLogStyle.swift in Sources */,
 				217E510ACC27414E9F35CF22 /* NetworkLogPresentation.swift in Sources */,
-				217E510ACC27414E9F35CF23 /* NetworkLogView.swift in Sources */,
-				217E510ACC27414E9F35CF24 /* NetworkLogDetailView.swift in Sources */,
-				217E510ACC27414E9F35CF25 /* NetworkPayloadView.swift in Sources */,
 				F9D63B621216C8AAEFBB9B23 /* GenreMovieList.swift in Sources */,
 				EDECBFD51C0420025E21C030 /* ExploreResults.swift in Sources */,
 				44EF2B1B315A58B372D58C2C /* SearchResults.swift in Sources */,
@@ -1899,9 +1879,22 @@
 				minimumVersion = 5.0.0;
 			};
 		};
+		217E510ACC27414E9F35CF42 /* XCRemoteSwiftPackageReference "network-log-kit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aldidwiki/network-log-kit.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		217E510ACC27414E9F35CF43 /* NetworkLogKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 217E510ACC27414E9F35CF42 /* XCRemoteSwiftPackageReference "network-log-kit" */;
+			productName = NetworkLogKit;
+		};
 		CEC654F8292F54C8007B393A /* SDWebImage */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = CEC654F7292F54C8007B393A /* XCRemoteSwiftPackageReference "SDWebImage" */;

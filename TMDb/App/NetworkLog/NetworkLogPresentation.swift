@@ -1,4 +1,5 @@
 #if DEBUG
+import NetworkLogKit
 import SwiftUI
 import UIKit
 
@@ -17,8 +18,7 @@ struct NetworkLogPresentation: ViewModifier {
                 .accessibilityHidden(true)
             }
             .fullScreenCover(isPresented: $isPresented, onDismiss: { listensForShake = true }) {
-                NetworkLogView(store: .shared)
-                    .preferredColorScheme(.light)
+                NetworkLogView()
             }
     }
 }
