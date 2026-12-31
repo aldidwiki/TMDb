@@ -4,20 +4,21 @@ import UIKit
 
 struct NetworkLogPresentation: ViewModifier {
     @State private var isPresented = false
+    @State private var listensForShake = true
 
     func body(content: Content) -> some View {
         content
             .background {
-                NetworkLogShakeListener(enabled: !isPresented) {
+                NetworkLogShakeListener(enabled: listensForShake) {
+                    listensForShake = false
                     isPresented = true
                 }
                 .allowsHitTesting(false)
                 .accessibilityHidden(true)
             }
-            .sheet(isPresented: $isPresented) {
+            .fullScreenCover(isPresented: $isPresented, onDismiss: { listensForShake = true }) {
                 NetworkLogView(store: .shared)
                     .preferredColorScheme(.light)
-                    .presentationDetents([.large])
             }
     }
 }

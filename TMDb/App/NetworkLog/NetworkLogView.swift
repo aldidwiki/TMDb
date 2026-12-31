@@ -83,7 +83,6 @@ struct NetworkLogView: View {
                 }
         }
         .foregroundStyle(NetworkLogStyle.text)
-        .presentationDragIndicator(path.isEmpty ? .visible : .hidden)
         .overlay(alignment: .bottom) {
             if let toastMessage {
                 Label(toastMessage, systemImage: "checkmark.circle")
